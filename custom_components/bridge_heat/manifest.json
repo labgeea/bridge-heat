@@ -1,0 +1,18 @@
+{
+  "domain": "bridge_heat",
+  "name": "Bridge Heat",
+  "version": "1.1.4",
+  "config_flow": true,
+  "dependencies": [
+    "recorder"
+  ],
+  "documentation": "https://github.com/labgeea/bridge-heat",
+  "issue_tracker": "https://github.com/labgeea/bridge-heat/issues",
+  "codeowners": [
+    "@labgeea",
+    "@kenzo-bento"
+  ],
+  "iot_class": "cloud_polling",
+  "integration_type": "service",
+  "requirements": []
+}

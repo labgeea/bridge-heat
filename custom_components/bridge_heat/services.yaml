@@ -1,0 +1,3 @@
+upload_data:
+  name: Upload Data
+  description: Administrator-only upload of approved environmental sensor history from the past 24 hours, if explicitly enabled.
